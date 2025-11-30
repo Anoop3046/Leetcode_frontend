@@ -1,10 +1,12 @@
 
-function Homepage() {
-    return (
+
+function Homepage(){
+
+    return(
         <>
-        Home page
+        HomePage
         </>
     )
 }
 
-export default Homepage;
+export default Homepage
